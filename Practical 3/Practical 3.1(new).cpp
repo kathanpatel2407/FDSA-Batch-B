@@ -17,7 +17,7 @@ void insertionSort(int marks[],int n)
     {
         int temp=marks[i];
         int j=i-1;
-        while(j>=0&&marks[j]>temp)
+        while(j>=0 && marks[j]>temp)
         {
             marks[j+1]=marks[j];
             j--;
@@ -30,7 +30,6 @@ void selectionSort(int marks[],int n)
     for(int i=0;i<n-1;i++)
     {
         int mi=i;
-
         for(int j=i+1;j<n;j++)
         {
             if(marks[j]<marks[mi])
@@ -61,7 +60,6 @@ void bubbleSort(int marks[],int n)
 int main()
 {
     int n,choice;
-
     cout<<"Enter the No. of Marks: ";
     cin>>n;
     int marks[n];
